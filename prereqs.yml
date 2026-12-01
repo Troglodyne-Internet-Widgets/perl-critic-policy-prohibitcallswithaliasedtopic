@@ -4,6 +4,7 @@
 runtime:
   requires:
     perl: '5.014'
+    Perl::Critic::Distribution: '0.004'
   # The policy does not load them.  It leaves to them what they report, so that
   # the three together cover a $_ that is an alias to the caller's data.
   recommends:
